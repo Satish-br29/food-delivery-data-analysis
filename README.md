@@ -172,5 +172,3 @@ Created five visualizations to understand delivery duration patterns using the c
 - [Distance vs Delivery Duration](visualizations/04_distance_vs_duration.png)
 - [Vehicle Comparison](visualizations/05_vehicle_comparison.png)
 
-### Notebook
-[Week 3 Visualization Notebook](notebooks/03_visualization.ipynb)
