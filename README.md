@@ -146,3 +146,31 @@ Explore the cleaned food delivery dataset to understand the factors associated w
 
 ### Tools Used
 Python, Pandas, NumPy, Matplotlib, Seaborn.
+
+## Week 3: Visualization & Interpretation
+
+### Objective
+Created five visualizations to understand delivery duration patterns using the cleaned food delivery dataset.
+
+### Visualizations and Key Observations
+
+1. **Delivery Duration Distribution (Histogram):** Most deliveries take approximately 15–32 minutes. The distribution is slightly right-skewed.
+
+2. **Traffic Comparison (Bar Chart):** Jam traffic has the highest median delivery duration (31 minutes), while Low traffic has the lowest (20 minutes).
+
+3. **Weather Comparison (Bar Chart):** Cloudy weather has the highest average delivery duration (28.92 minutes), while Sunny weather has the lowest (21.86 minutes).
+
+4. **Distance vs Delivery Duration (Scatter Plot):** A positive correlation of +0.321 was observed using 41,513 records. A total of 4,071 records with suspicious coordinates were excluded from this analysis.
+
+5. **Vehicle Comparison (Box Plot):** Motorcycles and bicycles have a median duration of 26 minutes, while scooters and electric scooters have a median of 24 minutes. Bicycle results should be interpreted cautiously because only 68 records are available.
+
+### Chart Files
+
+- [Delivery Duration Distribution](visualizations/01_delivery_duration_distribution.png)
+- [Traffic Comparison](visualizations/02_traffic_comparison.png)
+- [Weather Comparison](visualizations/03_weather_comparison.png)
+- [Distance vs Delivery Duration](visualizations/04_distance_vs_duration.png)
+- [Vehicle Comparison](visualizations/05_vehicle_comparison.png)
+
+### Notebook
+[Week 3 Visualization Notebook](notebooks/03_visualization.ipynb)
