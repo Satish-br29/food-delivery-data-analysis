@@ -112,6 +112,8 @@ food-delivery-data-analysis/
 - Unverified values are not automatically assumed to be incorrect.
 - Associations observed during analysis should not be interpreted as proof of causation.
 
+
+
 ## Week 2: Exploratory Data Analysis (EDA)
 
 ### Objective
@@ -147,6 +149,8 @@ Explore the cleaned food delivery dataset to understand the factors associated w
 ### Tools Used
 Python, Pandas, NumPy, Matplotlib, Seaborn.
 
+
+
 ## Week 3: Visualization & Interpretation
 
 ### Objective
@@ -171,4 +175,56 @@ Created five visualizations to understand delivery duration patterns using the c
 - [Weather Comparison](visualizations/03_weather_comparison.png)
 - [Distance vs Delivery Duration](visualizations/04_distance_vs_duration.png)
 - [Vehicle Comparison](visualizations/05_vehicle_comparison.png)
+
+
+
+## Week 4: Final Analysis and Project Documentation
+
+### Project Overview
+
+This project analyzes food delivery data to understand the factors associated with delivery duration. The complete analysis covers data understanding, data cleaning, exploratory data analysis, visualization, and final recommendations.
+
+### Dataset Summary
+
+- **Total Records:** 45,584
+- **Total Columns:** 20
+- **Target Variable:** `Time_taken (min)`
+- **Programming Language:** Python
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
+
+### Key Findings
+
+1. **Delivery Duration:** Average delivery time is 26.29 minutes, with a median of 26 minutes.
+2. **Traffic Conditions:** Median delivery time is 31 minutes during Jam traffic compared with 20 minutes during Low traffic.
+3. **Weather Conditions:** Average delivery time is 28.92 minutes during Cloudy weather compared with 21.86 minutes during Sunny weather.
+4. **Delivery Distance:** Straight-line distance has a positive correlation of +0.321 with delivery duration.
+5. **Multiple Deliveries:** Average delivery time increases from 22.88 minutes for zero multiple deliveries to 47.82 minutes for three multiple deliveries.
+6. **Vehicle Types:** Motorcycles have an average delivery duration of 27.61 minutes, while scooters and electric scooters average approximately 24.5 minutes.
+7. **Delivery Ratings:** Average delivery person rating is 4.64, with 53 unusual records containing a rating of 6.
+
+### Operational Recommendations
+
+1. **Improve Route Planning:** Investigate alternative routes and traffic-aware delivery assignments during heavy traffic.
+2. **Review Multiple-Order Assignments:** Examine order batching rules and delivery partner workload to understand longer delivery times.
+3. **Improve Delivery-Time Estimates:** Investigate using distance and weather information to make delivery-time estimates more realistic.
+
+These recommendations are proposals for further investigation, not guaranteed improvements.
+
+### Limitations and Assumptions
+
+- Calculated distance represents straight-line distance, not actual road distance.
+- 4,071 suspicious-coordinate records were excluded from distance analysis only.
+- The dataset does not contain delivery partner experience or actual route information.
+- Bicycle analysis has a small sample size of 68 records.
+- The official rating scale was not verified.
+- Correlations and group comparisons indicate associations, not causation.
+- Potential upper outliers were retained because they may represent genuine long deliveries.
+
+### Final Conclusion
+
+The analysis of 45,584 food delivery records identified differences in delivery duration across traffic, weather, distance, vehicle types, and multiple deliveries.
+
+The project demonstrates how data cleaning, exploratory data analysis, statistical summaries, and visualizations can help identify operational patterns and support data-driven decision-making.
+
+Further analysis with actual road distances, detailed traffic information, order sequences, and additional operational data would help validate these findings.
 
